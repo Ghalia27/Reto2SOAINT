@@ -1,0 +1,16 @@
+-------------------------------------------------------------------------------
+Test set: usuarios.UsuariosTest
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.552 s <<< FAILURE! - in usuarios.UsuariosTest
+usuarios.UsuariosTest.testAll  Time elapsed: 0.493 s  <<< ERROR!
+java.lang.RuntimeException: mismatched input 'F' expecting <EOF>
+	at com.intuit.karate.core.FeatureParser.parse(FeatureParser.java:74)
+	at com.intuit.karate.core.Feature.read(Feature.java:63)
+	at com.intuit.karate.resource.ResourceUtils.findFeatureFiles(ResourceUtils.java:95)
+	at com.intuit.karate.Runner$Builder.resolveAll(Runner.java:249)
+	at com.intuit.karate.Suite.<init>(Suite.java:171)
+	at com.intuit.karate.junit5.Karate.iterator(Karate.java:59)
+	at java.base/java.lang.Iterable.spliterator(Iterable.java:101)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+

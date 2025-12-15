@@ -1,0 +1,11 @@
+00:01:49.805 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+00:01:53.100 [main] ERROR c.intuit.karate.core.FeatureParser - not a valid feature file: usuarios/get-usuarios.feature - no viable alternative at input '\r\n\r\n  @usuarios @get\r\n  Background:'
+12:01:51.606 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+12:01:51.621 [main] INFO  com.intuit.karate.Suite - backed up existing 'target\karate-reports' dir to: target\karate-reports_1765558911606
+12:01:55.240 [main] ERROR c.intuit.karate.core.FeatureParser - not a valid feature file: usuarios/get-usuarios.feature - mismatched input 'F' expecting <EOF>
+12:05:09.717 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+12:05:09.769 [main] INFO  com.intuit.karate.Suite - backed up existing 'target\karate-reports' dir to: target\karate-reports_1765559109761
+12:10:27.259 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+12:10:27.259 [main] INFO  com.intuit.karate.Suite - backed up existing 'target\karate-reports' dir to: target\karate-reports_1765559427259
+12:12:35.932 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+12:12:35.937 [main] INFO  com.intuit.karate.Suite - backed up existing 'target\karate-reports' dir to: target\karate-reports_1765559555937
